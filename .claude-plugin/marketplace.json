@@ -1,0 +1,20 @@
+{
+  "name": "expert-thinking",
+  "owner": {
+    "name": "OkminLee",
+    "email": "leeokmin@gmail.com"
+  },
+  "metadata": {
+    "description": "Expert Thinking Protocol - Meta-cognitive and strategic problem-solving framework for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "etp",
+      "description": "Expert Thinking Protocol - 5-step meta-cognitive framework: Meta-Prompting, Tree of Thoughts, Self-Reflection, RAG Evidence Check, and ReAct execution",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/etp"]
+    }
+  ]
+}
